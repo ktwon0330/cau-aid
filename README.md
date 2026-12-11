@@ -61,4 +61,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 ## Author 
-Developed by Taewon Ku
+Developed by [Taewon Ku](https://github.com/ktwon0330)
