@@ -52,9 +52,13 @@ Balanced Accuracy: 0.95
 Enter the sepal.length and petal.length for the iris in the format 'sepal_length,petal_length': 5.1,1.8
 Predicted Label: Virginica
 ```
-
+## Notes
+* Ensure that ~
+* Modify ~
 
 ## License
 This project is licensed under the [MIT License](LICENSE).
 
 ---
+## Author 
+Developed by Taewon Ku
